@@ -67,6 +67,11 @@ dependencies {
     implementation(libs.material)
     testImplementation(libs.junit)
     implementation(libs.androidx.lifecycle.runtime.compose)
+    implementation("org.jetbrains.kotlin:kotlinx-serialization-json:1.9.0")
+    implementation("com.squareup.retrofit2:retrofit:2.11.0")
+    implementation("com-.squareup.okhttp3:loggin-interceptor:4.12.0")
+    implementation("com.jakewharton.retrofit:retrofit2-kotlinx-serialization-converter:1.0.0")
+
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     androidTestImplementation(libs.androidx.espresso.core)
